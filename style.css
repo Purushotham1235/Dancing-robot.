@@ -1,0 +1,195 @@
+body{
+    background:black;
+    color:white;
+ }
+
+ .main_div{
+    height:500px;
+    width:450px;
+    border:2px solid white;
+    margin:auto;
+    margin-top:100px
+
+}
+.face{
+    height:130px;
+    width:150px;
+    background: chartreuse;
+    margin-left:145px;
+    margin-top:30px;
+    border-top-left-radius:50%;
+    border-top-right-radius: 50%;
+    position:absolute;
+
+}
+.leye,.reye{
+    height:20px;
+    width:20px;
+    background:white;
+    border-radius: 50% ;
+    }
+    .eyes{
+        display:flex;
+        justify-content:space-around;
+        margin-top:90px;
+    }
+    
+.main_div:hover .face{
+    animation: changeface 1s infinite ease-in-out;
+
+}
+@keyframes changeface{
+    0%{transform:translateX(20px);}
+    25%{transform:translateX(-20px);}   
+    50%{transform:translateX(20px);}
+    75%{transform:translateX(-20px);}
+    100%{transform:translateX(20px);}
+
+}
+.main_div:hover .leye{
+    animation: changeleye 1s infinite ease-in-out;
+
+}
+@keyframes changeleye{
+    0%{background:black;}
+    50%{background:green;}
+    100%{background:blue;}
+    
+}
+.main_div:hover .reye{
+    animation: changereye 1s infinite ease-in-out;
+
+}
+@keyframes changereye{
+    0%{background:pink;}
+    50%{background:yellow;}
+    100%{background:red;}
+    
+}
+.larm{
+        height:120px;
+        width:23px;
+        background:chartreuse;
+        margin-right:10px;
+        margin-top:2px;
+        border-radius:50px;
+      }
+      .rarm{
+        height:120px;
+        width:23px;
+        background:chartreuse;
+        margin-left:10px;
+        margin-top:2px;
+        border-radius:50px;
+
+      }
+      .mid{
+        height: 150px;
+        width: 130px;
+        background: chartreuse;
+        border-radius: 5px;
+        }
+.center{
+    display:flex;
+    margin-top: 170px;
+    margin-left: 120px;
+}.main_div:hover .larm{
+    animation: changearm 2s infinite ease-in-out;
+}
+.main_div:hover .rarm{
+    animation: changearm 2s infinite ease-in-out;
+}
+@keyframes changearm{
+    0%{
+        transform: rotate(45deg);
+        transform-origin: top center;
+    }
+    25%{
+        transform: rotate(-45deg);
+        transform-origin: top center;
+    }
+    50%{
+        transform: rotate(45deg);
+        transform-origin: top center;
+    }
+    75%{
+        transform: rotate(-45deg);
+        transform-origin: top center;
+    }
+   100%{
+        transform: rotate(45deg);
+        transform-origin: top center;
+    }
+}
+.main_div:hover .mid{
+    animation: changemid 2s infinite ease-in-out;
+}
+@keyframes changemid{
+    0%{
+   transform: rotate(45deg);
+   transform-origin: top center;
+    }
+    25%{
+        transform: rotate(-45deg);
+        transform-origin: top center;
+    }
+    50%{
+        transform: rotate(45deg);
+        transform-origin: top center;
+    }
+    75%{
+        transform: rotate(-45deg);
+        transform-origin: top center;
+    }
+   100%{
+        transform: rotate(45deg);
+        transform-origin: top center;
+    }
+
+}
+.lleg{
+    height: 100px;
+    width: 20px;
+    background: chartreuse;
+    /* margin-top: 50%; */
+    border-radius: 10px;
+    margin-left: 10px;
+    margin-right: 20px;
+    /* position: absolute; */
+}
+.main_div:hover .lleg{
+    animation: changelleg 2s 10 ease-in-out;
+}
+@keyframes changelleg{
+    0%{transform: translateY(20px);}
+    25%{transform: translateX(-20px);}
+    50%{transform: translateY(20px);}
+    75%{transform: translateX(-20px);}
+    100%{transform: translateY(20px);}
+}
+.rleg{
+    height: 100px;
+    width: 20px;
+    background: chartreuse;
+    /* margin-top: 50%; */
+    border-radius: 10px;
+    margin-left: 10px;
+    margin-right: 20px;
+    /* position: absolute; */
+}
+.main_div:hover .rleg{
+    animation: changerleg 2s 10 ease-in;
+}
+@keyframes changerleg{
+    0%{transform: translateY(20px);}
+    25%{transform: translateX(-20px);}
+    50%{transform: translateY(20px);}
+    75%{transform: translateX(-20px);}
+    100%{transform: translateY(20px);}
+}
+
+.legs{
+    display: flex;
+    margin-top: 0px;
+    margin-left: 175px;
+}
